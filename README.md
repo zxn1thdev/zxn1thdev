@@ -1,7 +1,7 @@
 # Welcome to my profile!
 ### 🙋🏻‍♂️ About Me
 * Augsburg, Bayern, Germany
-* `18` years of age
+* `19` years of age
 * Apprentice in Software Development
 
 ### 🌐 Social Stuff
